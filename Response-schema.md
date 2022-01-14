@@ -1,5 +1,5 @@
 Το παρακάτω JSON schema περιγράφει την δομή του response την οποία το API αναμένεται να επιστρέψει. Επιπλεόν μπορεί να ερμηνευτεί ως validator.
-
+```json
 {
   "$schema": "http://json-schema.org/draft-07/schema",
   "type": "object",
@@ -123,3 +123,4 @@
     }
   }
 }
+```
