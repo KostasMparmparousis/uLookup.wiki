@@ -36,6 +36,10 @@
         "verbose": {
             "type" : "boolean",
             "examples": false
+        },
+        "institution": {
+            "type" : "string",
+            "examples": [ "uoa" ]
         }
     },
     "required" : ["ssn", "ssnCountry"]
