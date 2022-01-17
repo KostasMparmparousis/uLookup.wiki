@@ -10,19 +10,19 @@
         "No ssn given"
       ]
     },
-    "warnings": {
+    "warning": {
       "type": "object",
       "properties": {
-        "institutions": {
+        "uids": {
           "type": "array",
           "items": {
             "type": "string"
           }
         },
-        "warning": {
+        "message": {
           "type": "string",
           "examples": [
-            "XXXX already appended to a uid record in the DS"
+            "Uids above already appended to a uid record in the DS"
           ]
         }
       }
@@ -30,95 +30,96 @@
     "conflicts": {
       "type": "object",
       "properties": {
-        "confict": {
-          "type": "object",
-          "properties": {
-            "institution": {
-              "type": "string",
-              "examples": [
-                "teithe"
-              ]
-            },
-            "sisConflicts": {
-              "type": "number",
-              "examples": [
-                1
-              ]
-            },
-            "hrmsConflicts": {
-              "type": "number",
-              "examples": [
-                1
-              ]
-            },
-            "hrms2Conflicts": {
-              "type": "number",
-              "examples": [
-                1
-              ]
-            },
-            "dsConflicts": {
-              "type": "number",
-              "examples": [
-                1
-              ]
-            },
-            "details": {
-              "type": "array",
-              "items": {
-                "type": "object",
-                "properties": {
-                  "type": {
-                    "type": "string",
-                    "examples": [
-                      "null-value",
-                      "existing-login"
-                    ]
-                  },
-                  "description": {
-                    "type": "string",
-                    "examples": [
-                      "A record exists in 'SIS DB View' with the same loginName, but NULL SSN",
-                      " record exists in 'SIS DB View' with the same loginName, but a different date of birth"
-                    ]
-                  },
-                  "conflictingData": {
-                    "type": "string",
-                    "examples": [
-                      "SSN",
-                      "birthDate"
-                    ]
-                  },
-                  "conflictingRecordKey": {
-                    "type": "string",
-                    "examples": [
-                      "registrationID=0002-07-003586,systemID=003586"
-                    ]
-                  },
-                  "conflictSource": {
-                    "type": "string",
-                    "examples": [
-                      "sis",
-                      "hrms"
-                    ]
-                  }
-                }
-              }
-            }
-          }
+        "sisConflicts": {
+          "type": "number",
+          "examples": [
+            1
+          ]
+        },
+        "hrmsConflicts": {
+          "type": "number",
+          "examples": [
+            1
+          ]
+        },
+        "hrms2Conflicts": {
+          "type": "number",
+          "examples": [
+            1
+          ]
+        },
+        "dsConflicts": {
+          "type": "number",
+          "examples": [
+            1
+          ]
         }
       }
     },
-    "personPairedWith": {
+    "detailedConflicts": {
       "type": "array",
       "items": {
-        "type": "string"
-      }
-    },
-    "suggestions": {
-      "type": "array",
-      "items": {
-        "type": "string"
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "examples": [
+              "null-value",
+              "existing-login"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "examples": [
+              "A record exists in 'SIS DB View' with the same loginName, but NULL SSN",
+              " record exists in 'SIS DB View' with the same loginName, but a different date of birth"
+            ]
+          },
+          "conflictingData": {
+            "type": "string",
+            "examples": [
+              "SSN",
+              "birthDate"
+            ]
+          },
+          "conflictingRecordKey": {
+            "type": "string",
+            "examples": [
+              "registrationID=0002-07-003586,systemID=003586"
+            ]
+          },
+          "conflictSource": {
+            "type": "string",
+            "examples": [
+              "sis",
+              "hrms"
+            ]
+          },
+            "requestValue": {
+            "type": "string",
+            "examples": [
+              "12312312312"
+            ]
+          },
+            "conflictingValue": {
+            "type": "string",
+            "examples": [
+              "12312312313"
+            ]
+          }
+        }
+      },
+      "personPairedWith": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "suggestions": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
       }
     }
   }
