@@ -113,18 +113,21 @@
           }
         }
       },
+
       "personPairedWith": {
         "type": "array",
         "items": {
           "type": "string"
         }
       },
+
       "suggestions": {
         "type": "array",
         "items": {
           "type": "string"
         }
       }
+
     }
   }
 }
