@@ -2,7 +2,7 @@
 
 Ενδεικτικά ανεπιτυχείς responses καθώς και η πιθανή αιτία για την μή πραγμάτωση τους ακολουθούν παρακάτω:
 
-### Example 2.
+### Example 1.
 *Κλήση του endpoint χωρίς να έχει προσδιοριστεί το ίδρυμα.*
 ```json
 {
@@ -54,7 +54,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 501,
+  "Response code" : 51,
   "message" : "Could not connect to 'uoa' DB View, incorrect connection details"
 }
 ```
