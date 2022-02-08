@@ -11,5 +11,5 @@
 [Validator Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-Request-schema
 [Validator Failed Calls]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-unsuccessful-calls
 [Validator Complete Calls]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-successfull-calls
-[Validator Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-unsuccessful-calls
+[Validator Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-response-schema
 
