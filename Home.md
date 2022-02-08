@@ -1,1 +1,1 @@
-Welcome to the LoginName-Validity-Checker wiki!
+Welcome to the Title Placeholder wiki!
