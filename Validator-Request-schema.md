@@ -37,6 +37,10 @@
             "type" : "boolean",
             "examples": false
         },
+        "findExisting": {
+            "type" : "boolean",
+            "examples": true
+        },
         "institution": {
             "type" : "string",
             "examples": [ "uoa" ]
