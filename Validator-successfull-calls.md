@@ -19,7 +19,8 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  
+  "Response code" : 100,
+  "message" : "No Conflicts Found"
 }
 ```
 
@@ -38,7 +39,11 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-
+  "Response code" : 100,
+  "message" : "No Conflicts Found, 12312312312-GR is already paired with at least 1 loginName",
+  "personPairedWith": [
+    "gunetdemo"
+  ]
 }
 ```
 
@@ -58,7 +63,8 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-
+  "Response code" : 120,
+  "message" : "No Conflicts Found"
 }
 ```
 
@@ -77,7 +83,11 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-
+  "Response code" : 200,
+  "message" : "Conflicts Found, 12312312312-GR is already paired with at least 1 loginName",
+  "personPairedWith": [
+    "gunetdemo.p"
+  ]
 }
 ```
 
@@ -97,7 +107,49 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-
+  "Response code" : 200,
+  "message" : "Conflicts Found, 12312312312-GR is already paired with at least 1 loginName",
+  "conflicts": [
+    {
+      "type":"existing-login",
+      "description":"A record exists in 'DS' with the same loginName, but a different year of birth",
+      "conflictingData":"birthYear",
+      "conflictingRecordKey":"academicID=E2Q4KXGLNSPLB25T8TLLT5",
+      "conflictSource":"ds",
+      "requestValue":"1973",
+      "conflictingValue":"1977"
+    },
+    {
+      "type":"existing-login",
+      "description":"A record exists in 'SIS DB View' with the same loginName, but a different year of birth",
+      "conflictingData":"birthYear",
+      "conflictingRecordKey":"registrationID=0001-05-003000,systemID=003000",
+      "conflictSource":"sis",
+      "requestValue":"1973",
+      "conflictingValue":"1977"
+    },
+    {
+      "type":"existing-login",
+      "description":"A record exists in 'Associates DB View' with the same loginName, but a different year of birth",
+      "conflictingData":"birthYear",
+      "conflictingRecordKey":"registrationID=1,systemID=1",
+      "conflictSource":"associates",
+      "requestValue":"1973",
+      "conflictingValue":"1977"
+    },
+    {
+      "type":"existing-login",
+      "description":"A record exists in 'HRMS DB View' with the same loginName, but a different year of birth",
+      "conflictingData":"birthYear",
+      "conflictingRecordKey":"registrationID=ΔΠ-9128,systemID=1802",
+      "conflictSource":"hrms",
+      "requestValue":"1973",
+      "conflictingValue":"1977"
+    }
+  ],
+  "personPairedWith": [
+    "gunetdemo.p"
+  ]
 }
 ```
 
@@ -116,6 +168,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-
+  "Response code" : 300, 
+  "message" : "gunetdemo already exists while not following the typical DS Account generation procedure"
 }
 ```
