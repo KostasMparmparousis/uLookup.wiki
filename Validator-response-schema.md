@@ -55,13 +55,13 @@
               "hrms"
             ]
           },
-            "requestValue": {
+          "requestValue": {
             "type": "string",
             "examples": [
               "12312312312"
             ]
           },
-            "conflictingValue": {
+          "conflictingValue": {
             "type": "string",
             "examples": [
               "12312312313"
@@ -74,7 +74,7 @@
         "items": {
           "type": "string"
         }
-      },
+      }
     }
   }
 }
