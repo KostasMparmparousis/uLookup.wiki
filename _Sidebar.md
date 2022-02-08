@@ -1,7 +1,7 @@
 ### loginNameValidator
 
 * [Request Attributes][Attrs]
-* [Request Schema Validator][Request Validator]
+* [Request Schema Validator][https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Request-schema]
 * Calls
     * [Failed][Failed Calls]
     * [Complete][Complete Calls]
