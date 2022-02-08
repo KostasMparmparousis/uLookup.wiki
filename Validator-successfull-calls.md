@@ -69,7 +69,7 @@
   "ssn": "12312312312",
   "ssnCountry": "GR",
   "birthDate": "19770825",
-  "birthYear": "1977",
+  "birthYear": "1973",
   "loginName": "gunetdemo",
   "institution": "uoa"
 }
@@ -88,7 +88,7 @@
   "ssn": "12312312312",
   "ssnCountry": "GR",
   "birthDate": "19770825",
-  "birthYear": "1977",
+  "birthYear": "1973",
   "loginName": "gunetdemo",
   "institution": "uoa",
   "verbose": true
