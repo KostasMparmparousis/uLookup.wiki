@@ -4,63 +4,19 @@
   "$schema": "http://json-schema.org/draft-07/schema",
   "type": "object",
   "properties": {
-
-    "error": {
-      "type": "string",
+    "Response code": {
+      "type": "integer",
       "examples": [
-        "No ssn given"
+        "100"
       ]
     },
-
-    "warning": {
-      "type": "object",
-      "properties": {
-        "uids": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "message": {
-          "type": "string",
-          "examples": [
-            "Uids above already appended to a uid record in the DS"
-          ]
-        }
-      }
+    "message": {
+      "type": "string",
+      "examples": [
+        "No Conflicts Found"
+      ]
     },
-
     "conflicts": {
-      "type": "object",
-      "properties": {
-        "sisConflicts": {
-          "type": "number",
-          "examples": [
-            1
-          ]
-        },
-        "hrmsConflicts": {
-          "type": "number",
-          "examples": [
-            1
-          ]
-        },
-        "hrms2Conflicts": {
-          "type": "number",
-          "examples": [
-            1
-          ]
-        },
-        "dsConflicts": {
-          "type": "number",
-          "examples": [
-            1
-          ]
-        }
-      }
-    },
-
-    "detailedConflicts": {
       "type": "array",
       "items": {
         "type": "object",
@@ -113,21 +69,12 @@
           }
         }
       },
-
       "personPairedWith": {
         "type": "array",
         "items": {
           "type": "string"
         }
       },
-
-      "suggestions": {
-        "type": "array",
-        "items": {
-          "type": "string"
-        }
-      }
-
     }
   }
 }
