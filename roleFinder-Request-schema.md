@@ -12,6 +12,10 @@
         "institution": {
             "type" : "string",
             "examples": [ "uoa" ]
+        },
+        "onlyActive": {
+            "type" : "boolean",
+            "examples": false
         }
     }
 }
