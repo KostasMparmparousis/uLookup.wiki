@@ -37,7 +37,7 @@
 ```json
 {
   "Response code" : 100,
-  "message" : "No Conflicts Found, 12312312312-GR is already paired with 'gunetdemo'"
+  "message" : "No Conflicts Found"
 }
 ```
 
