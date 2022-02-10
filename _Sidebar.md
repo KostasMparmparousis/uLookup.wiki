@@ -1,5 +1,6 @@
 ### loginNameValidator
 
+* [Guide][Validator Attrs]
 * [Request Attributes][Validator Attrs]
 * [Request Schema Validator][Validator Request]
 * [Complete Calls][Validator Complete Calls]
@@ -7,6 +8,7 @@
 
 ### loginNameSuggestor
 
+* [Guide][Validator Attrs]
 * [Request Attributes][Suggestor Attrs]
 * [Request Schema Validator][Suggestor Request]
 * [Complete Calls][Suggestor Complete Calls]
@@ -14,6 +16,7 @@
 
 ### roleFinder
 
+* [Guide][Validator Attrs]
 * [Request Attributes][roleFinder Attrs]
 * [Request Schema Validator][roleFinder Request]
 * [Complete Calls][roleFinder Complete Calls]
@@ -34,5 +37,8 @@
 [roleFinder Complete Calls]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-successful-calls
 [roleFinder Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-response-schema
 [error Codes]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Error-Codes-and-Examples
+[loginNameValidator]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/loginNameValidator
+[loginNameSuggestor]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/loginNameSuggestor
+[roleFinder]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder
 
 
