@@ -1,6 +1,6 @@
 ### loginNameValidator
 
-* [Guide][Validator Attrs]
+* [Guide][loginNameValidator]
 * [Request Attributes][Validator Attrs]
 * [Request Schema Validator][Validator Request]
 * [Complete Calls][Validator Complete Calls]
@@ -8,7 +8,7 @@
 
 ### loginNameSuggestor
 
-* [Guide][Validator Attrs]
+* [Guide][loginNameSuggestor]
 * [Request Attributes][Suggestor Attrs]
 * [Request Schema Validator][Suggestor Request]
 * [Complete Calls][Suggestor Complete Calls]
@@ -16,7 +16,7 @@
 
 ### roleFinder
 
-* [Guide][Validator Attrs]
+* [Guide][roleFinder]
 * [Request Attributes][roleFinder Attrs]
 * [Request Schema Validator][roleFinder Request]
 * [Complete Calls][roleFinder Complete Calls]
