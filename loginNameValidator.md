@@ -6,7 +6,7 @@ Examines if a given loginName can be safely attributed to a new Account.
 
 ### Response Code Table
 
-| Response Code | No conflicts | Conflicts Found | improperly created in DS | findExisting flag *false* | previous loginNames *found* | previous loginNames *not found* |
+| Response Code | No conflicts | Conflicts Found | Manual Assignment of a loginName (DS) | findExisting flag *false* | previous loginNames *found* | previous loginNames *not found* |
 | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
 | 1100 | :heavy_check_mark: |  |  |  | :heavy_check_mark: |  |
 | 1110 | :heavy_check_mark: |  |  |  |  | :heavy_check_mark: |
