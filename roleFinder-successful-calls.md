@@ -12,7 +12,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 000,
+  "Response code" : 3000,
   "message": "barbarousisk not found in any Database"
 }
 ```
@@ -29,7 +29,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 100,
+  "Response code" : 3100,
   "message": "gunetdemo found",
   "Roles" : [
     "Student"
@@ -49,7 +49,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 111,
+  "Response code" : 3111,
   "message": "gunetdemo found",
   "Roles" : [
     "Student",
