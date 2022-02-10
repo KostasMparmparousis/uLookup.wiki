@@ -14,7 +14,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 210,
+  "Response code" : 2210,
   "message": "12312312313-GR combination not found in any Database, Generator did not manage to create suggested names"
 }
 ```
@@ -29,7 +29,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 100,
+  "Response code" : 2100,
   "message": "12312312312-GR is already paired with at least 1 loginName, Generator managed to create suggested names",
   "personPairedWith": [
     "gunetdemo"
@@ -57,7 +57,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 300,
+  "Response code" : 2300,
   "message":"SSN not given, SSNCountry not given, Generator managed to create suggested names",
   "suggestions":  [
     "kos_mparm",
@@ -84,7 +84,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 100,
+  "Response code" : 2100,
   "message": "12312312312-GR is already paired with at least 1 loginName, Generator managed to create suggested names",
   "personPairedWith": [
     "gunetdemo"
