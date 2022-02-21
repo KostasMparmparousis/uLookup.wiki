@@ -6,13 +6,13 @@
 * [Complete Calls][Validator Complete Calls]
 * [Response Schema Validator][Validator Response]
 
-### loginNameSuggestor
+### loginNameSuggester
 
-* [Guide][loginNameSuggestor]
-* [Request Attributes][Suggestor Attrs]
-* [Request Schema Validator][Suggestor Request]
-* [Complete Calls][Suggestor Complete Calls]
-* [Response Schema Validator][Suggestor Response]
+* [Guide][loginNameSuggester]
+* [Request Attributes][Suggester Attrs]
+* [Request Schema Validator][Suggester Request]
+* [Complete Calls][Suggester Complete Calls]
+* [Response Schema Validator][Suggester Response]
 
 ### roleFinder
 
@@ -28,17 +28,17 @@
 [Validator Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-Request-schema
 [Validator Complete Calls]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-successful-calls
 [Validator Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-response-schema
-[suggestor Attrs]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Suggestor-Request-Attributes
-[suggestor Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Suggestor-Request-schema
-[suggestor Complete Calls]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Suggestor-successful-calls
-[suggestor Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Suggestor-response-schema
+[Suggester Attrs]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Suggester-Request-Attributes
+[Suggester Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Suggester-Request-schema
+[Suggester Complete Calls]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Suggester-successful-calls
+[Suggester Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Suggester-response-schema
 [roleFinder Attrs]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-Request-Attributes
 [roleFinder Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-Request-schema
 [roleFinder Complete Calls]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-successful-calls
 [roleFinder Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-response-schema
 [error Codes]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Error-Codes-and-Examples
 [loginNameValidator]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/loginNameValidator
-[loginNameSuggestor]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/loginNameSuggestor
+[loginNameSuggester]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/loginNameSuggester
 [roleFinder]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder
 
 
