@@ -68,19 +68,19 @@
             ]
           }
         }
-      },
-      "personPairedWith": {
-        "type": "array",
-        "items": {
-          "type": "string"
-        }
-      },
-     "nullAttrs": {
-        "type": "array",
-        "items": {
-          "type": "string"
-        }
       }
+    },
+    "personPairedWith": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+    },
+    "nullAttrs": {
+        "type": "array",
+        "items": {
+            "type": "string"
+        }
     }
   }
 }
