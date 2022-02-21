@@ -169,3 +169,28 @@
   "message" : "gunetdemo already exists while not following the typical DS Account generation procedure"
 }
 ```
+### Example 6.
+*Αίτηση δημιουργίας λογαριασμού με ολοκληρωμένα στοιχεία, του οποίου όμως για το **loginName** ενω υπάρχει τουλάχιστον μία εγγραφή σε κάποιο source, δεν βρέθηκαν επαρκή στοιχεία ώστε να μπορούμε να πούμε με σιγουριά ότι πρόκειται για το ίδιο άτομο (_1 ή περισσότερα απο τα πεδία **SSN**, **SSNCountry**, **birthDate**, **birthYear** είναι **NULL παντού**_).*
+```json
+{
+  "ssn": "12312312312",
+  "ssnCountry": "GR",
+  "birthDate": "19770823",
+  "birthYear": "1977",
+  "loginName": "gunetdemo",
+  "institution": "uoa"
+}
+```
+*To response που θα επιστραφεί:*
+```json
+{
+  "Response code" : 310, 
+  "message" : "Some key attributes were found to be NULL across every View for 'gunetdemo'", 
+  "nullAttrs": [
+    "ssn",
+    "birthDate",
+    "birthYear",
+    "ssnCountry"
+  ]
+}
+```
