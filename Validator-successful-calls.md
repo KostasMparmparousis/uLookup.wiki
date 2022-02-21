@@ -17,7 +17,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 1110,
+  "Response code" : 110,
   "message" : "No Conflicts Found, 12312312313-GR combination not found in any Database"
 }
 ```
@@ -36,7 +36,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 1100,
+  "Response code" : 100,
   "message" : "No Conflicts Found"
 }
 ```
@@ -57,7 +57,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 1100,
+  "Response code" : 100,
   "message" : "No Conflicts Found, 12312312312-GR is already paired with at least 1 loginName",
   "personPairedWith": [
     "gunetdemo"
@@ -80,7 +80,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 1200,
+  "Response code" : 200,
   "message" : "Conflicts Found, 12312312312-GR is already paired with at least 1 loginName",
   "personPairedWith": [
     "gunetdemo.p"
@@ -104,7 +104,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 1200,
+  "Response code" : 200,
   "message" : "Conflicts Found, 12312312312-GR is already paired with at least 1 loginName",
   "conflicts": [
     {
@@ -165,7 +165,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 1300, 
+  "Response code" : 300, 
   "message" : "gunetdemo already exists while not following the typical DS Account generation procedure"
 }
 ```
