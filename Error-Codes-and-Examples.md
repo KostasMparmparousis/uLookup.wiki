@@ -1,13 +1,8 @@
 # Error Codes
 
-* **X400**: Missing attribute in JSON Request.
-* **X401**: Missing connection details for the institution given.
-* **X500**: Wrong/Invalid connection details for the given institution's Views and Data Server.
-
-X is a reference to the endpoint called:
-* 1: loginNameValidator
-* 2: loginNameSuggestor
-* 3: RoleFinder
+* **400**: Missing attribute in JSON Request.
+* **401**: Missing connection details for the institution given.
+* **500**: Wrong/Invalid connection details for the given institution's Views and Data Server.
 
 # Error Examples
 
@@ -15,7 +10,7 @@ X is a reference to the endpoint called:
 *(The attribute "institution" was not provided in the JSON request)*
 ```json
 {
-  "Response code" : X400,
+  "Response code" : 400,
   "message": "No institution provided"
 }
 ```
@@ -24,7 +19,7 @@ X is a reference to the endpoint called:
 *(Connection Details for uoa were not found)*
 ```json
 {
-  "Response code" : X401,
+  "Response code" : 401,
   "message" : "Could not connect to 'uoa'"
 }
 ```
@@ -33,7 +28,7 @@ X is a reference to the endpoint called:
 *(Connection Details for the SIS were incorrect)*
 ```json
 {
-  "Response code" : X500,
+  "Response code" : 500,
   "message" : "Could not connect to the SIS"
 }
 ```
