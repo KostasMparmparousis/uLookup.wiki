@@ -74,6 +74,12 @@
         "items": {
           "type": "string"
         }
+      },
+     "nullAttrs": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
       }
     }
   }
