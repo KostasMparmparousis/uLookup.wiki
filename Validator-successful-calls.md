@@ -17,7 +17,7 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 110,
+  "Response code" : 120,
   "message" : "No Conflicts Found, 12312312313-GR combination not found in any Database"
 }
 ```
@@ -57,11 +57,11 @@
 *To response που θα επιστραφεί:*
 ```json
 {
-  "Response code" : 100,
+  "Response code" : 110,
   "message" : "No Conflicts Found, 12312312312-GR is already paired with at least 1 loginName",
   "personPairedWith": [
     "gunetdemo"
-  ]
+   ]
 }
 ```
 
@@ -81,10 +81,7 @@
 ```json
 {
   "Response code" : 200,
-  "message" : "Conflicts Found, 12312312312-GR is already paired with at least 1 loginName",
-  "personPairedWith": [
-    "gunetdemo.p"
-  ]
+  "message" : "Conflicts Found, 12312312312-GR is already paired with at least 1 loginName"
 }
 ```
 
