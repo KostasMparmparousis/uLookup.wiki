@@ -1,4 +1,4 @@
-Το παρακάτω JSON schema περιγράφει την δομή του request την οποία το ***loginNameSuggestor*** αναμένει να παραλάβει. Επιπλεόν μπορεί να ερμηνευτεί ως validator ενός request.
+Το παρακάτω JSON schema περιγράφει την δομή του request την οποία το ***loginNameSuggester*** αναμένει να παραλάβει. Επιπλεόν μπορεί να ερμηνευτεί ως validator ενός request.
 
 ```json
 {
