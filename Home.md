@@ -1,1 +1,1 @@
-Welcome to the Title Placeholder wiki!
+Welcome to the University-Registration-Companion wiki!
