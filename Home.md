@@ -1,1 +1,1 @@
-Welcome to the University-Registration-Companion wiki!
+Welcome to the University Registration Companion wiki!
