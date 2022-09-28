@@ -42,5 +42,5 @@
 [loginNameValidator]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/loginNameValidator
 [loginNameSuggester]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/loginNameSuggester
 [roleFinder]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder
-[build local]: https://github.com/KostasMparmparousis/uLookup/wiki/Build-a-local-uLookup-installation.
+[build local]: https://github.com/KostasMparmparousis/uLookup/wiki/Build-a-local-uLookup-installation
 
