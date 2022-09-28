@@ -1,4 +1,4 @@
-1. Install required packages
+1. Install the required packages.
 ```
 sudo apt-get install openjdk-11-jdk git tar 
 ```
@@ -61,7 +61,7 @@ java -jar uLookup.jar -i institution_name -m local
 - ***Build with Dependencies*** (downloads all the jars necessary for the application to operate. The dependencies/jars needed are defined in the **pom.xml** file)
 
 
-12. Run uLookup. The service will be available to access via its UI with the browser of your choice http://localhost:4567/ and via the API. The following are some example calls of the API
+12. Run uLookup. The service will be available to access via its UI with the browser of your choice (http://localhost:4567/) and via the API. The following are some example calls of the API
 ```
 ----------------------------------VALIDATOR---------------------------------------------
 
