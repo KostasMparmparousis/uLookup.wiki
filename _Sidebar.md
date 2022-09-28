@@ -24,6 +24,7 @@
 
 [Error Codes][error Codes]   
 [Build Local Installation][build local]
+[Resolve Connection Errors][resolve Errors]
 
 
 [Validator Attrs]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-Request-Attributes
@@ -43,4 +44,5 @@
 [loginNameSuggester]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/loginNameSuggester
 [roleFinder]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder
 [build local]: https://github.com/KostasMparmparousis/uLookup/wiki/Build-a-local-uLookup-installation
+[resolve Errors]: https://github.com/KostasMparmparousis/uLookup/wiki/How-to-resolve-connection-errors
 
