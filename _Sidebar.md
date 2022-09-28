@@ -22,7 +22,9 @@
 * [Complete Calls][roleFinder Complete Calls]
 * [Response Schema Validator][roleFinder Response]
 
-[Error Codes][error Codes]
+[Error Codes][error Codes]   
+[Build Local Installation][build local]
+
 
 [Validator Attrs]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-Request-Attributes
 [Validator Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-Request-schema
@@ -40,5 +42,5 @@
 [loginNameValidator]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/loginNameValidator
 [loginNameSuggester]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/loginNameSuggester
 [roleFinder]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder
-
+[build local]: https://github.com/KostasMparmparousis/uLookup/wiki/Build-a-local-uLookup-installation
 
