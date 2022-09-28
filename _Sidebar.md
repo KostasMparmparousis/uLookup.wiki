@@ -23,7 +23,7 @@
 * [Response Schema Validator][roleFinder Response]
 
 [Error Codes][error Codes]   
-[Build Local Installation][build local]
+[Build Local Installation][build local]   
 [Resolve Connection Errors][resolve Errors]
 
 
