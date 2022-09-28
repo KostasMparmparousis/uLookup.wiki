@@ -11,9 +11,9 @@ git clone https://github.com/KostasMparmparousis/uLookup.git
 
 4. Create the directories where uLookup is meant to look for _connectors_, _authentication tokens_, and _persistence_ files.
 ```
-mkdir -p /etc/v_vd/
-mkdir -p /etc/v_vd/conn
-mkdir -p /etc/v_vd/tokens
+sudo mkdir -p /etc/v_vd/
+sudo mkdir -p /etc/v_vd/conn
+sudo mkdir -p /etc/v_vd/tokens
 mkdir -p uLookup/src/main/resources/META-INF
 ```
 
