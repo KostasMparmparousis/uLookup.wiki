@@ -24,8 +24,8 @@
 
 ### How to
 
-[Build Local Installation][build local]   
-[Resolve Connection Errors][resolve Errors]
+* [Build Local Installation][build local]
+* [Resolve Connection Errors][resolve Errors]
 
 
 [Validator Attrs]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-Request-Attributes
