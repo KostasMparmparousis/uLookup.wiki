@@ -22,6 +22,8 @@
 * [Complete Calls][roleFinder Complete Calls]
 * [Response Schema Validator][roleFinder Response]
 
+### How to
+
 [Build Local Installation][build local]   
 [Resolve Connection Errors][resolve Errors]
 
