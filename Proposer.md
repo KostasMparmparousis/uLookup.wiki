@@ -11,8 +11,10 @@ Responsible for suggesting possible loginNames for a new Account, by:
 | :----: | :----: | :----: | :----: | :----: | :----: | 
 | 100 | :heavy_check_mark: |  | | :heavy_check_mark: |  |
 | 110 | :heavy_check_mark: |  | |  | :heavy_check_mark: |
+| | | | | | |
 | 200 |  | :heavy_check_mark: |  | :heavy_check_mark: |  |
 | 210 |  | :heavy_check_mark: | |  | :heavy_check_mark: |
+| | | | | | |
 | 300 |  | | :heavy_check_mark: | :heavy_check_mark: |  |
 | 310 |  | | :heavy_check_mark: |  | :heavy_check_mark: |
 
