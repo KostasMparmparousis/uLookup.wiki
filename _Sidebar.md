@@ -14,13 +14,13 @@
 * [Examples][Proposer Examples]
 * [Response Schema][Proposer Response]
 
-### roleFinder
+### Finder
 
-* [Guide][roleFinder]
-* [Request Attributes][roleFinder Attrs]
-* [Request Schema Validator][roleFinder Request]
-* [Complete Calls][roleFinder Complete Calls]
-* [Response Schema Validator][roleFinder Response]
+* [Guide][Finder]
+* [Request Attributes][Finder Attrs]
+* [Request Schema Validator][Finder Request]
+* [Complete Calls][Finder Complete Calls]
+* [Response Schema Validator][Finder Response]
 
 ### How to
 
@@ -36,13 +36,12 @@
 [Proposer Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer-Request-schema
 [Proposer Examples]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer-Examples
 [Proposer Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer-response-schema
-[roleFinder Attrs]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-Request-Attributes
-[roleFinder Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-Request-schema
-[roleFinder Complete Calls]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-successful-calls
-[roleFinder Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-response-schema
+[Finder Attrs]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Finder-Request-Attributes
+[Finder Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Finder-Request-schema
+[Finder Complete Calls]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Finder-successful-calls
+[Finder Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Finder-response-schema
 [loginNameValidator]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator
 [loginNameProposer]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer
-[roleFinder]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder
+[Finder]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Finder
 [build local]: https://github.com/KostasMparmparousis/uLookup/wiki/Build-a-local-uLookup-installation
 [resolve Errors]: https://github.com/KostasMparmparousis/uLookup/wiki/How-to-resolve-connection-errors
-
