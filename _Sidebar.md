@@ -2,9 +2,9 @@
 
 * [Guide][loginNameValidator]
 * [Request Attributes][Validator Attrs]
-* [Request Schema Validator][Validator Request]
+* [Request Schema][Validator Request]
 * [Examples][Validator Examples]
-* [Response Schema Validator][Validator Response]
+* [Response Schema][Validator Response]
 
 ### loginNameSuggester
 
