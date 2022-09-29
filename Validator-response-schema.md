@@ -1,5 +1,3 @@
-Το παρακάτω JSON schema περιγράφει την δομή του response την οποία το ***loginNameValidator*** αναμένεται να επιστρέψει. Επιπλεόν μπορεί να ερμηνευτεί ως validator.
-```json
 {
   "$schema": "http://json-schema.org/draft-07/schema",
   "type": "object",
@@ -32,7 +30,7 @@
             "type": "string",
             "examples": [
               "A record exists in 'SIS DB View' with the same loginName, but NULL SSN",
-              " record exists in 'SIS DB View' with the same loginName, but a different date of birth"
+              "A record exists in 'SIS DB View' with the same loginName, but a different date of birth"
             ]
           },
           "conflictingData": {
@@ -75,13 +73,6 @@
         "items": {
           "type": "string"
         }
-    },
-    "nullAttrs": {
-        "type": "array",
-        "items": {
-            "type": "string"
-        }
     }
   }
 }
-```
