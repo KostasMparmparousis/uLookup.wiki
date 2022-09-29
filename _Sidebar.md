@@ -1,4 +1,4 @@
-### loginNameValidator
+### Validator
 
 * [Guide][loginNameValidator]
 * [Request Attributes][Validator Attrs]
@@ -40,7 +40,7 @@
 [roleFinder Complete Calls]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-successful-calls
 [roleFinder Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-response-schema
 [error Codes]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Error-Codes-and-Examples
-[loginNameValidator]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/loginNameValidator
+[loginNameValidator]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator
 [loginNameSuggester]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/loginNameSuggester
 [roleFinder]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder
 [build local]: https://github.com/KostasMparmparousis/uLookup/wiki/Build-a-local-uLookup-installation
