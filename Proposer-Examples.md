@@ -1,101 +1,68 @@
-Τα παρακάτω responses προκύπτουν ύστερα από επιτυχείς/ολοκληρωμένες κλήσεις του ***loginNameSuggester***:
+Τα παρακάτω responses προκύπτουν ύστερα από επιτυχείς/ολοκληρωμένες κλήσεις του ***Proposer***:
 
-### Example 1.
-*Αναζήτηση βάσει ΑΜΚΑ για προηγούμενα loginNames στις βάσεις δεδομένων. Προκύπτουν 2 ενδεχόμενα:*
+### Example 1: Only SSN-SSNCountry included in the request.
+*Αναζήτηση βάσει δωσμένου **ΑΜΚΑ** για **προηγούμενα loginNames** στις βάσεις δεδομένων. Προκύπτουν 2 ενδεχόμενα:*
 
-- Δεν υπάρχει εγγραφή με αυτό το ΑΜΚΑ.
+- **Υπάρχει εγγραφή** με αυτό το ΑΜΚΑ (αν είναι διαθέσιμα στα Views ή στον DS τα ***firstNameEn***, ***lastNameEn***  ο generator θα παράξει και άλλα πιθανά loginName)(***100***). 
 ```json
 {
-  "ssn": "12312312313",
-  "ssnCountry": "GR",
-  "institution": "uoa"
-}
-```
-*To response που θα επιστραφεί:*
-```json
-{
-  "Response code" : 210,
-  "message": "12312312313-GR combination not found in any Database, Generator did not manage to create suggested names"
-}
-```
-- Υπάρχει εγγραφή με αυτό το ΑΜΚΑ (αν υπάρχουν και τα firstNameEn, lastNameEn  ο generator θα παράξει και άλλα πιθανά loginName).
-```json
-{
-  "ssn": "12312312312",
-  "ssnCountry": "GR",
-  "institution": "uoa"
-}
-```
-*To response που θα επιστραφεί:*
-```json
-{
-  "Response code" : 100,
-  "message": "12312312312-GR is already paired with at least 1 loginName, Generator managed to create suggested names",
+  "Response code": 100,
+  "Message": "Person already owns a loginName. Also the following loginNames are available.",
   "personPairedWith": [
     "gunetdemo"
   ],
-  "suggestions":  [
-    "dokim_xri",
-    "xri_dokim",
-    "imasti_sto",
-    "sto_imasti",
-    "dokimast",
-    "xristodok"
+  "suggestions": [
+    "dokimastikos.xristos",
+    "xristos.dokimastikos",
+    "dokimastikos.x",
+    "dokimastikos.xr",
+    "dokimastikos.xri",
+    "x.dokimastikos"
   ]
 }
 ```
 
-### Example 2.
-*Μόνο δημιουργία αποδεκτών loginName απο τον generator βάσει firstName, lastName.*
+- **Δεν υπάρχει** εγγραφή με αυτό το ΑΜΚΑ (***210***).
 ```json
 {
-  "firstName": "Kostas",
-  "lastName": "Mparmparousis",
-  "institution": "uoa"
+  "Response code": 210,
+  "Message": "No suggestions available."
 }
 ```
-*To response που θα επιστραφεί:*
+
+### Example 2: Only firstName-lastName included in the request.
+*Μόνο δημιουργία αποδεκτών loginName απο τον generator βάσει firstName, lastName.*(***300***)
 ```json
 {
-  "Response code" : 300,
-  "message":"SSN not given, SSNCountry not given, Generator managed to create suggested names",
-  "suggestions":  [
-    "kos_mparm",
-    "mparm_kos",
-    "armpar_tas",
-    "tas_armpar",
-    "kosmparmparousi",
-    "kostmparmparou"
+  "Response code": 300,
+  "Message": "The following loginNames are available.",
+  "suggestions": [
+    "kostas.mparmparousis",
+    "mparmparousis.kostas",
+    "k.mparmparousis",
+    "ko.mparmparousis",
+    "kos.mparmparousis",
+    "mparmparousis.k"
   ]
 }
 ```
 
-### Example 3.
-*Εύρεση προηγούμενων loginNames που έχουν αποδωθεί για αυτό το ΑΜΚΑ και δημιουργία αποδεκτών loginName απο τον generator βάσει firstName, lastName.*
+### Example 3: Both  SSN-SSNCountry & firstName-lastName were included in the request.
+*Εύρεση προηγούμενων loginNames που έχουν αποδωθεί για αυτό το ΑΜΚΑ και δημιουργία αποδεκτών loginName απο τον generator βάσει firstName, lastName.*(***100***)
 ```json
 {
-  "ssn": "12312312312",
-  "ssnCountry": "GR",
-  "firstName": "Kostas",
-  "birthYear": "Mparmparousis",
-  "institution": "uoa"
-}
-```
-*To response που θα επιστραφεί:*
-```json
-{
-  "Response code" : 100,
-  "message": "12312312312-GR is already paired with at least 1 loginName, Generator managed to create suggested names",
+  "Response code": 100,
+  "Message": "Person already owns a loginName. Also the following loginNames are available.",
   "personPairedWith": [
     "gunetdemo"
   ],
-  "suggestions":  [
-    "kos_mparm",
-    "mparm_kos",
-    "kos_parous",
-    "parous_kos",
-    "komparmpar",
-    "kosmpa"
+  "suggestions": [
+    "kostas.mparmparousis",
+    "mparmparousis.kostas",
+    "k.mparmparousis",
+    "ko.mparmparousis",
+    "kos.mparmparousis",
+    "mparmparousis.k"
   ]
 }
 ```
