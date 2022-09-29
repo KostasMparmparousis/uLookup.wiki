@@ -18,9 +18,9 @@
 
 * [Guide][Finder]
 * [Request Attributes][Finder Attrs]
-* [Request Schema Validator][Finder Request]
-* [Complete Calls][Finder Complete Calls]
-* [Response Schema Validator][Finder Response]
+* [Request Schema][Finder Request]
+* [Examples][Finder Examples]
+* [Response Schema][Finder Response]
 
 ### How to
 
@@ -38,7 +38,7 @@
 [Proposer Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer-response-schema
 [Finder Attrs]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Finder-Request-Attributes
 [Finder Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Finder-Request-schema
-[Finder Complete Calls]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Finder-successful-calls
+[Finder Examples]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Finder-Examples
 [Finder Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Finder-response-schema
 [loginNameValidator]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator
 [loginNameProposer]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer
