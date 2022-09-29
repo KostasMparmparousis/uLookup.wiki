@@ -20,10 +20,6 @@
         "lastName": {
             "type" : "string",
             "examples": [ "Mparmparousis" ]
-        },
-        "institution": {
-            "type" : "string",
-            "examples": [ "uoa" ]
         }
     }
 }
