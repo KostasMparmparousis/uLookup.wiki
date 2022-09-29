@@ -1,4 +1,4 @@
-Το παρακάτω JSON schema περιγράφει την δομή του response την οποία το loginNameValidator αναμένεται να επιστρέψει. Επιπλεόν μπορεί να ερμηνευτεί ως validator.
+Το παρακάτω JSON schema περιγράφει την **δομή του response** την οποία αναμένεται να επιστρέψει o **Validator**.
 ```
 {
   "$schema": "http://json-schema.org/draft-07/schema",
