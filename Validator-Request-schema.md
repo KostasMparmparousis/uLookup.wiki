@@ -1,4 +1,4 @@
-Το παρακάτω JSON schema περιγράφει την δομή του request την οποία το ***loginNameValidator*** αναμένει να παραλάβει. Επιπλεόν μπορεί να ερμηνευτεί ως validator ενός request.
+Το παρακάτω JSON schema περιγράφει την δομή του request την οποία το ***Validator*** αναμένει να παραλάβει. Επιπλεόν μπορεί να ερμηνευτεί ως validator ενός request.
 
 ```json
 {
@@ -25,10 +25,6 @@
             "type" : "string",
             "examples": [ "20001231" ]
         },
-        "birthYear": {
-            "type" : "string",
-            "examples": [ "1994" ]
-        },
         "loginName": {
             "type" : "string",
             "examples": [ "nicPapad" ]
@@ -37,11 +33,7 @@
             "type" : "boolean",
             "examples": false
         },
-        "institution": {
-            "type" : "string",
-            "examples": [ "uoa" ]
-        }
     },
-    "required" : ["ssn", "ssnCountry"]
+    "required" : ["ssn", "ssnCountry", "birthDate", "loginName"]
 }
 ```
