@@ -10,9 +10,9 @@
 
 * [Guide][loginNameProposer]
 * [Request Attributes][Proposer Attrs]
-* [Request Schema Validator][Proposer Request]
-* [Complete Calls][Proposer Complete Calls]
-* [Response Schema Validator][Proposer Response]
+* [Request Schema][Proposer Request]
+* [Examples][Proposer Examples]
+* [Response Schema][Proposer Response]
 
 ### roleFinder
 
@@ -33,7 +33,7 @@
 [Validator Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-response-schema
 [Proposer Attrs]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer-Request-Attributes
 [Proposer Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer-Request-schema
-[Proposer Complete Calls]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer-successful-calls
+[Proposer Examples]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer-Examples
 [Proposer Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer-response-schema
 [roleFinder Attrs]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-Request-Attributes
 [roleFinder Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-Request-schema
