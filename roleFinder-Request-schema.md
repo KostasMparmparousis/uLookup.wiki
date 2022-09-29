@@ -1,4 +1,4 @@
-Το παρακάτω JSON schema περιγράφει την δομή του request την οποία το ***roleFinder*** αναμένει να παραλάβει. Επιπλεόν μπορεί να ερμηνευτεί ως validator ενός request.
+Το παρακάτω JSON schema περιγράφει την δομή του request την οποία το ***Finder*** αναμένει να παραλάβει.
 
 ```json
 {
@@ -8,14 +8,6 @@
         "loginName": {
             "type" : "string",
             "examples": [ "gunetdemo" ]
-        },
-        "institution": {
-            "type" : "string",
-            "examples": [ "uoa" ]
-        },
-        "onlyActive": {
-            "type" : "boolean",
-            "examples": false
         }
     }
 }
