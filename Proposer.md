@@ -3,8 +3,8 @@ Responsible for suggesting possible loginNames for a new Account, by:
 * Generating new userNames based on *firstName* & *lastName*.
 
 ### Requests
-- [Request Attributes.](https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Suggester-Request-Attributes)
-- [Request Schema.](https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Suggester-Request-schema)
+- [Request Attributes.](https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer-Request-Attributes)
+- [Request Schema.](https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer-Request-schema)
 
 ### Response Code Table
 | Response Code | SSN Found | SSN Not Found | SSN Not given | userNameGeneration successful | userNameGeneration failed | 
@@ -17,5 +17,5 @@ Responsible for suggesting possible loginNames for a new Account, by:
 | 310 |  | | :heavy_check_mark: |  | :heavy_check_mark: |
 
 ### Responses
-- [Response Schema.](https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Suggester-response-schema)
-- [Successful Calls.](https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Suggester-successful-calls)
+- [Response Schema.](https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer-response-schema)
+- [Examples.](https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer-Examples)
