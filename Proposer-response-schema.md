@@ -13,7 +13,7 @@
     "message": {
       "type": "string",
       "examples": [
-        "No Conflicts Found"
+        "Person already owns a loginName. Also the following loginNames are available."
       ]
     },
     "personPairedWith": {
