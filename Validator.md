@@ -22,4 +22,4 @@ Examines if a given loginName can be safely attributed to a new Account.
 
 ### Responses
 - [Response Schema.](https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-response-schema)
-- [Successful Calls.](https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-successful-calls)
+- [Examples](https://github.com/KostasMparmparousis/uLookup/wiki/Validator-Examples)
