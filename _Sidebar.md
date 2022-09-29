@@ -3,7 +3,7 @@
 * [Guide][loginNameValidator]
 * [Request Attributes][Validator Attrs]
 * [Request Schema Validator][Validator Request]
-* [Complete Calls][Validator Complete Calls]
+* [Examples][Validator Examples]
 * [Response Schema Validator][Validator Response]
 
 ### loginNameSuggester
@@ -29,7 +29,7 @@
 
 [Validator Attrs]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-Request-Attributes
 [Validator Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-Request-schema
-[Validator Complete Calls]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-successful-calls
+[Validator Examples]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-Examples
 [Validator Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-response-schema
 [Suggester Attrs]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Suggester-Request-Attributes
 [Suggester Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Suggester-Request-schema
