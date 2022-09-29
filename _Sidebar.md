@@ -22,7 +22,6 @@
 * [Complete Calls][roleFinder Complete Calls]
 * [Response Schema Validator][roleFinder Response]
 
-[Error Codes][error Codes]   
 [Build Local Installation][build local]   
 [Resolve Connection Errors][resolve Errors]
 
@@ -39,7 +38,6 @@
 [roleFinder Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-Request-schema
 [roleFinder Complete Calls]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-successful-calls
 [roleFinder Response]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder-response-schema
-[error Codes]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Error-Codes-and-Examples
 [loginNameValidator]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator
 [loginNameProposer]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Proposer
 [roleFinder]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/roleFinder
