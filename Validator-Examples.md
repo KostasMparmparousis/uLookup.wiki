@@ -1,43 +1,21 @@
-Τα παρακάτω responses προκύπτουν ύστερα από επιτυχείς/ολοκληρωμένες κλήσεις του ***loginNameValidator***:
+Τα παρακάτω responses προκύπτουν ύστερα από επιτυχείς/ολοκληρωμένες κλήσεις του ***Validator***:
 
-### Example 1.
-*Αίτηση δημιουργίας λογαριασμού η οποία δεν επιστρέφει **κανένα conflict** βάσει αναζήτησης με το loginName. Επιπλέον ισχύει το 1 απο τα 2 ενδεχόμενα για τον αιτούμενο με αυτό το **Α.Μ.Κ.Α.**:*
+### No conflicts.
+*Αίτηση δημιουργίας λογαριασμού η οποία δεν επιστρέφει **κανένα conflict** βάσει αναζήτησης με το loginName. Πιθανά είναι τα παρακάτω σενάρια:
 
-- Είναι ο πρώτος λογαριασμός που δημιουργεί.
+* Είναι ο **πρώτος λογαριασμός** του υποψηφίου στο ίδρυμα (100).
 ```json
 {
-  "ssn": "12312312313",
-  "ssnCountry": "GR",
-  "birthDate": "19770823",
-  "birthYear": "1977",
-  "loginName": "gunetdemo",
-  "institution": "uoa"
-}
-```
-*To response που θα επιστραφεί:*
-```json
-{
-  "Response code" : 120,
-  "message" : "No Conflicts Found, 12312312313-GR combination not found in any Database"
+ "Response code": 100,
+ "Message": "No conflicts. Also this will probably be the Person's first Account in any registry."
 }
 ```
 
-- Θέλει να ξαναχρησιμοποιήσει το συγκεκριμένο loginName που του έχει ήδη αποδωθεί.
+* Θέλει να χρησιμοποιήσει το συγκεκριμένο loginName που του έχει γινει **reserved** (101).
 ```json
 {
-  "ssn": "12312312312",
-  "ssnCountry": "GR",
-  "birthDate": "19770823",
-  "birthYear": "1977",
-  "loginName": "gunetdemo",
-  "institution": "uoa"
-}
-```
-*To response που θα επιστραφεί:*
-```json
-{
-  "Response code" : 100,
-  "message" : "No Conflicts Found"
+ "Response code": 101,
+ "Message": "No conflicts. The Person has already reserved the requested loginName."
 }
 ```
 
