@@ -1,4 +1,4 @@
-Το παρακάτω JSON schema περιγράφει την δομή του response την οποία το ***roleFinder*** αναμένεται να επιστρέψει. Επιπλεόν μπορεί να ερμηνευτεί ως validator.
+Το παρακάτω JSON schema περιγράφει την δομή του response την οποία το ***Finder*** αναμένεται να επιστρέψει.
 ```json
 {
   "$schema": "http://json-schema.org/draft-07/schema",
@@ -16,11 +16,17 @@
         "No Conflicts Found"
       ]
     },
-    "Roles": {
+    "Affiliations": {
       "type": "array",
       "items": {
         "type": "string"
       }
+    },
+    "primaryAffiliation": {
+      "type": "string",
+      "examples": [
+        "staff"
+      ]
     }
   }
 }
