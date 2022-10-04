@@ -4,7 +4,7 @@ _**Log:**_
 ```
 Caused by: javax.naming.AuthenticationException: [LDAP: error code 49 - Invalid Credentials]
 ```
-_**Propable cause:**_ Wrong/Old credentials    
+_**Propable cause:**_ Wrong/Old credentials.    
 _**Solution:**_ Look in the "identity" shared folder for a email by the institution in question.
 
 ***
@@ -13,7 +13,7 @@ _**Log:**_
 ```
 Caused by: javax.naming.CommunicationException: ds.xxx.gr:636 [Root exception is java.net.ConnectException: Connection timed out (Connection timed out)]
 ```
-_**Propable cause:**_ DS Firewall blocking your request    
+_**Propable cause:**_ DS Firewall blocking your request.    
 _**Solution:**_ The problem will **resolve itself**, when you **ask the institution** to allow requests from the production VM address. However, if you are desperate to make it work from your **localhost**, you can do the following:
 ```
 (connect via ssh to access)
@@ -71,6 +71,17 @@ _**Solution:**_ Comment the mysql8-connector in pom.xml and uncomment the mysql5
             <version>5.1.46</version>
         </dependency>
 ```
+***
+
+_**Log:**_
+```
+(uLookup)
+Caused by: java.sql.SQLException: Access denied for user 'username'@'connection_url' (using password: YES)
+(dbeaver)
+Access denied for user 'username'@'connection_url' (using password: YES)
+```
+_**Propable cause:**_ Too many failed requests have locked us out of the View's firewall.    
+_**Solution:**_ Contact the Database's Admin and ask him to flush the View's hosts so we can try again.
 ***
 
 
