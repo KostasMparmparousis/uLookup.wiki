@@ -24,7 +24,7 @@ ssh -p 65432 -NTf -L 1636:ds.xxx.gr:636 access.noc.uoa.gr
 ```
 ***
 
-## View Connection Errors
+## DB View Connection Errors
 
 _**Log:**_
 ```
