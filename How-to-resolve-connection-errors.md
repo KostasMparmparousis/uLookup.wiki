@@ -65,11 +65,11 @@ _**Solution:**_ Comment the mysql8-connector in pom.xml and uncomment the mysql5
             <artifactId>mysql-connector-java</artifactId>
             <version>8.0.17</version>
         </dependency>-->
-        <dependency>
-            <groupId>mysql</groupId>
-            <artifactId>mysql-connector-java</artifactId>
-            <version>5.1.46</version>
-        </dependency>
+   <dependency>
+        <groupId>mysql</groupId>
+        <artifactId>mysql-connector-java</artifactId>
+        <version>5.1.46</version>
+   </dependency>
 ```
 ***
 
@@ -90,7 +90,7 @@ _**Solution:**_ Contact the Database's Admin and ask him to flush the View's hos
 Caused by: javax.net.ssl.SSLHandshakeException: The server selected protocol version TLS10 is not accepted by client preferences [TLS13, TLS12]
 ```
 **Propable cause:** TLSv1 algorithm is disabled while connecting to an older database.    
-**Solution:** Find file /usr/lib/jvm/java-11-openjdk-amd64/conf/security/java.security, go to jdk.tls.disabledAlgorithms and delete ***TLSv1*** from the list. The end result will look like this:
+**Solution:** Find file /usr/lib/jvm/java-11-openjdk-amd64/conf/security/java.security, go to jdk.tls.disabledAlgorithms and ***delete TLSv1*** from the list. The end result will look like this:
 ```
 jdk.tls.disabledAlgorithms=SSLv3, TLSv1.1, RC4, DES, MD5withRSA, \
     DH keySize < 1024, EC keySize < 224, 3DES_EDE_CBC, anon, NULL, \
