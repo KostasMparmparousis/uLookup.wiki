@@ -31,7 +31,7 @@ There is a possibility where you receive a **list of signed certificates**, and 
 * Given your **VM's IP**, ask the institution to include a record that matches **the IP to ulookup.xxx.gr in the institution's DNS**. Meanwhile and **for testing purposes**,  you can temporarily match the IP to that name by adding a record in your */etc/hosts/*.
 
 
-* **Send** the service and the required files to the **production VM**. You can send every file via scp manually if you so wish, however that would not be very efficient. Below you can see the method I personally use, feel free to optimize it as you wish.    
+* **Send** the required files to the **production VM** and **start** the service. You can send every file via scp manually if you so wish, however that would not be very efficient. Below you can see the method I personally use, feel free to optimize it as you wish.    
 
 You will need to have the following 2 sub-directories (*institution_name/*, *template/*) with the structure demonstrated below, as well as the script ***sendTar.sh***, all located in the **same directory**.
 
@@ -94,7 +94,7 @@ Then, **while inside the directory**, you should run the script sendTar.sh using
 ./sendTar.sh institution_name
 ```
 
-Then **connect** to the production VM **via ssh**, where you will find the ***uLookup-deployment.tar.gz*** at the ROOT folder. If the production VM **already has a working ulookup service**, it might be a good idea to **do the following**:
+Then **connect** to the production VM **via ssh**, where you will find the compressed file ***uLookup-deployment.tar.gz*** at the ROOT folder. If the production VM **already has a working ulookup service**, it might be a good idea to **stop it** before continuing:
 ```
 systemctl stop apache2
 systemctl stop ulookup
