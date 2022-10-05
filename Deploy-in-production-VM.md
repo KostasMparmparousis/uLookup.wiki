@@ -13,8 +13,8 @@ java -jar uLookup.jar -i institution_name -m local            (either from termi
 *** 
 
 3. You need to create and send a ***Certificate Signing Request(CSR)*** to the institution, which they will approve.The sequence differs depending on the **Root CA** that specific institution uses:
-  * HARICA: [Login](https://cm.harica.gr) using your account via ***Academic Login***, select ***Server Certificates->Request new certificate*** and fill the upcoming forms. Then the certificate will **automatically** be sent to the Institution's admin. **But, you need to keep the certificate's key!** **When the admin signs the certificate**, you will be notified to **login** again and **retrieve it**. **After the approval**, the certificate need to be **retrieved within a week**.
-  * TERENA: Create the CSR via the following command   ```openssl req -new -key ulookup.key -out ulookup_cert.csr \
+  * _HARICA_: [Login](https://cm.harica.gr) using your account via ***Academic Login***, select ***Server Certificates->Request new certificate*** and fill the upcoming forms. Then the certificate will **automatically** be sent to the Institution's admin. **But, you need to keep the certificate's key!** **When the admin signs the certificate**, you will be notified to **login** again and **retrieve it**. **After the approval**, the certificate need to be **retrieved within a week**.
+  * _TERENA_: Create the CSR via the following command   ```openssl req -new -key ulookup.key -out ulookup_cert.csr \
 -subj "/C=GR/ST=Athens/O=GUnet/OU=GR/CN=ulookup.xxx.gr"```, and send the ***ulookup_cert.csr*** via email to the admin. **Again, you have to save the certificate's key!** Then the admin has to approve the request and **send you back the signed certificate**.
 
 There is a possibility where you receive a **list of signed certificates**, and it's up to you to **determine which one to use**. In that case, you can use the following commands, in order to find out the **correct certificate**. This needs to be done, or else the service  **won't be able to start via Apache** when deployed.
