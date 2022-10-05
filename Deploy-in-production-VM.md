@@ -108,4 +108,4 @@ chmod +x uLookup-deployment/deployment.sh
 
 (Note: While the script is running, you might need to confirm an apt-update or 2 and set the NTP to ntp.uoa.gr, if it isn't already set).
 
-You will most likely be warned if something goes wrong with the installation, however you can check if the installation has been deployed using ```systemctl status ulookup```
+You will most likely **be warned if something goes wrong** with the installation, however you can **check** if the installation **has been deployed** using ```systemctl status ulookup```.
