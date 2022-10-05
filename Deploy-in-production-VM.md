@@ -31,4 +31,81 @@ There is a possibility where you receive a **list of signed certificates**, and 
 * Given your **VM's IP**, ask the institution to include a record that matches **the IP to ulookup.xxx.gr in the institution's DNS**. Meanwhile and **for testing purposes**,  you can temporarily match the IP to that name by adding a record in your */etc/hosts/*.
 
 
-* balls.
+* **Send** the service and the required files to the **production VM**. You can send every file via scp manually if you so wish, however that would not be very efficient. Below you can see the method I personally use, feel free to optimize it as you wish.    
+
+You will need to have the following 2 sub-directories (*institution_name/*, *template/*) with the structure demonstrated below, as well as the script ***sendTar.sh***, all located in the **same directory**.
+
+**directoryName/institution_name/**
+```
+├── certificates                              (ssl certificates)
+│   ├── ulookup.key
+│   ├── ulookup_cert.pem
+
+├── configs                                   (apache configurations)
+│   ├── (empty)
+
+├── conn                                      (connection details)
+│   ├── institution_name.properties
+│   ├── institution_name_hrms.properties 
+│   ├── institution_name_hrms2.properties
+│   ├── institution_name_ds.properties
+
+├── resources                                 (html-css resources)
+│   ├── (empty)
+
+
+├── tokens                                    (authentication Tokens)
+│   ├── webAccessKey 
+│   ├── apiAccessKey 
+
+```
+**directoryName/template/**
+```
+├── certificates                              (ssl certificates)
+│   ├── (empty)
+
+├── configs                                   (apache configurations)
+│   ├── 000-default.conf 
+│   ├── 000-empty.conf 
+│   ├── 000-empty-ssl.conf 
+│   ├── default-ssl.conf 
+│   ├── security.conf 
+│   ├── ulookup-redir.conf 
+│   ├── ulookup-ssl.conf 
+
+├── conn                                      (connection details)
+│   ├── (empty)
+
+
+├── resources                                 (html-css resources)
+│   ├── static (directory)
+
+
+├── tokens                                    (authentication Tokens)
+│   ├── (empty)
+
+
+├── deployment.sh                             (deployment script)
+├── ulookup.service                           (apache service) 
+
+```
+Then, **while inside the directory**, you should run the script sendTar.sh using the institution's name as an argument:
+```
+./sendTar.sh institution_name
+```
+
+Then **connect** to the production VM **via ssh**, where you will find the ***uLookup-deployment.tar.gz*** at the ROOT folder. If the production VM **already has a working ulookup service**, it might be a good idea to **do the following**:
+```
+systemctl stop apache2
+systemctl stop ulookup
+```
+Then, you can simply **execute the following script** and the service will **deploy itself**.
+```
+mkdir uLookup-deployment && tar -xf uLookup-deployment.tar.gz -C uLookup-deployment --strip-components 1
+chmod +x uLookup-deployment/deployment.sh
+./uLookup-deployment/deployment.sh institution_name
+```
+
+(Note: While the script is running, you might need to confirm an apt-update or 2 and set the NTP to ntp.uoa.gr, if it isn't already set).
+
+You will most likely be warned if something goes wrong with the installation, however you can check if the installation has been deployed using ```systemctl status ulookup```
