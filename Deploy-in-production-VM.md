@@ -31,4 +31,4 @@ There is a possibility where you receive a **list of signed certificates**, and 
 * Given your **VM's IP**, ask the institution to include a record that matches **the IP to ulookup.xxx.gr in the institution's DNS**. Meanwhile and **for testing purposes**,  you can temporarily match the IP to that name by adding a record in your */etc/hosts/*.
 
 
-*balls.
+* balls.
