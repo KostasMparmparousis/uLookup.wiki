@@ -21,9 +21,7 @@ There is a possibility where you receive a **list of signed certificates**, and 
   * ```openssl x509 -noout -modulus -in ulookup_xxx_yyy.zzz | openssl md5```
   * ```openssl rsa -noout -modulus -in ulookup.key | openssl md5```
 
-**If the 2 values match**, save the certificate with the name ***"ulookup_cert.pem"***.
-
-When its all said and done, you should have the 2 following files stored in a directory for that institution:
+**If the 2 values match**, save the certificate with the name ***"ulookup_cert.pem"***. When its all said and done, you should have the 2 following files stored in a directory for that institution:
   * ***ulookup.key*** (certificate key)
   * ***ulookup_cert.pem*** (signed certificate)
 
