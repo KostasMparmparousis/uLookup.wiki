@@ -102,7 +102,7 @@ Continuing on, **while inside the mentioned directory in your computer**, you sh
 ./sendTar.sh institution_name
 ```
 
-The script will send the compressed file ***uLooukup-deployment.tar.gz*** with all the necessary files to the production VM. Finally, you can connect to it and simply **execute the following script** with the service **deploying itself**.
+The script will send the compressed file ***uLookup-deployment.tar.gz*** with all the necessary files to the production VM. Finally, you can connect to it and simply **execute the following script** with the service **deploying itself**.
 ```
 mkdir uLookup-deployment && tar -xf uLookup-deployment.tar.gz -C uLookup-deployment
 chmod +x uLookup-deployment/deployment.sh
