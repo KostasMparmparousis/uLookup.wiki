@@ -89,18 +89,20 @@ You will need to have the following 2 sub-directories (*institution_name/*, *tem
 ├── ulookup.service                           (apache service) 
 
 ```
-Then, **while inside the directory**, you should run the script sendTar.sh using the institution's name as an argument:
-```
-./sendTar.sh institution_name
-```
 
-Then **connect** to the production VM **via ssh**, where you will find the compressed file ***uLookup-deployment.tar.gz*** at the ROOT folder. If the production VM **already has a working ulookup service**, it might be a good idea to **stop it** before continuing:
+Before proceeding, if the production VM **already has a working ulookup service**, it might be a good idea to **stop it** before continuing, after **connecting** to it **via ssh**:
 ```
 rm -r uLookup-deployment*
 systemctl stop apache2
 systemctl stop ulookup
 ```
-Then, you can simply **execute the following script** and the service will **deploy itself**.
+
+Continuing on, **while inside the mentioned directory in your computer**, you should run the script sendTar.sh using the institution's name as an argument:
+```
+./sendTar.sh institution_name
+```
+
+The script will send the compressed file ***uLooukup-deployment.tar.gz*** with all the necessary files to the production VM. Finally, you can connect to it and simply **execute the following script** with the service **deploying itself**.
 ```
 mkdir uLookup-deployment && tar -xf uLookup-deployment.tar.gz -C uLookup-deployment
 chmod +x uLookup-deployment/deployment.sh
