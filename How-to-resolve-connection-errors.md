@@ -4,7 +4,7 @@ _**Log:**_
 ```
 Caused by: javax.naming.AuthenticationException: [LDAP: error code 49 - Invalid Credentials]
 ```
-_**Propable cause:**_ Wrong/Old credentials.    
+_**Probable cause:**_ Wrong/Old credentials.    
 _**Solution:**_ Look in the "identity" shared folder for a email by the institution in question.
 
 ***
@@ -13,7 +13,7 @@ _**Log:**_
 ```
 Caused by: javax.naming.CommunicationException: ds.xxx.gr:636 [Root exception is java.net.ConnectException: Connection timed out (Connection timed out)]
 ```
-_**Propable cause:**_ DS Firewall blocking your request.    
+_**Probable cause:**_ DS Firewall blocking your request.    
 _**Solution:**_ The problem will **resolve itself**, when you **ask the institution** to allow requests from the production VM address. However, if you are desperate to make it work from your **localhost**, you can do the following:
 ```
 (connect via ssh to access)
@@ -38,7 +38,7 @@ or
 
 (no log for oracle servers annoyingly, only an enormous request time, that might eventually expire.)
 ```
-_**Propable cause:**_ Wrong/Old credentials.    
+_**Probable cause:**_ Wrong/Old credentials.    
 _**Solution:**_ Look in the "identity" shared folder for a email by the institution in question.
 
 ***
@@ -48,7 +48,7 @@ _**Log:**_
 Caused by: org.hibernate.exception.SQLGrammarException: could not extract ResultSet
 Caused by: java.sql.SQLSyntaxErrorException: Table '...' doesn't exist
 ```
-_**Propable cause:**_ non mysql8 database, probably ***mysql5***, might require older connectors and hibernate version.    
+_**Probable cause:**_ non mysql8 database, probably ***mysql5***, might require older connectors and hibernate version.    
 _**Solution:**_ Comment the mysql8-connector in pom.xml and uncomment the mysql5-connector. Also comment the hibernate5 version while uncommenting the hibernate4.3.11 version. The result will look something like this:
 ```
     <properties>
@@ -80,7 +80,7 @@ Caused by: java.sql.SQLException: Access denied for user 'username'@'connection_
 (dbeaver)
 Access denied for user 'username'@'connection_url' (using password: YES)
 ```
-_**Propable cause:**_ Too many failed requests have locked us out of the View's firewall.    
+_**Probable cause:**_ Too many failed requests have locked us out of the View's firewall.    
 _**Solution:**_ Contact the Database's Admin and ask him to flush the View's hosts so we can try again.
 ***
 
@@ -89,7 +89,7 @@ _**Solution:**_ Contact the Database's Admin and ask him to flush the View's hos
 ```
 Caused by: javax.net.ssl.SSLHandshakeException: The server selected protocol version TLS10 is not accepted by client preferences [TLS13, TLS12]
 ```
-**Propable cause:** TLSv1 algorithm is disabled while connecting to an older database.    
+**Probable cause:** TLSv1 algorithm is disabled while connecting to an older database.    
 **Solution:** Find file /usr/lib/jvm/java-11-openjdk-amd64/conf/security/java.security, go to jdk.tls.disabledAlgorithms and ***delete TLSv1*** from the list. The end result will look like this:
 ```
 jdk.tls.disabledAlgorithms=SSLv3, TLSv1.1, RC4, DES, MD5withRSA, \
