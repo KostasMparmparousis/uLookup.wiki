@@ -28,6 +28,7 @@
 * [Resolve Connection Errors][resolve Errors]
 * [Deploy in Production VM][deploy in production vm]
 
+[Invitation Letter][invitation letter]
 
 [Validator Attrs]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-Request-Attributes
 [Validator Request]: https://github.com/KostasMparmparousis/LoginName-Validity-Checker/wiki/Validator-Request-schema
@@ -47,3 +48,4 @@
 [build local]: https://github.com/KostasMparmparousis/uLookup/wiki/Build-a-local-uLookup-installation
 [resolve Errors]: https://github.com/KostasMparmparousis/uLookup/wiki/How-to-resolve-connection-errors
 [deploy in production vm]: https://github.com/KostasMparmparousis/uLookup/wiki/Deploy-in-production-VM
+[invitation letter]: https://github.com/KostasMparmparousis/uLookup/wiki/uLookup-Invitation-Letter
