@@ -1,6 +1,6 @@
 1. Install the required packages.
 ```
-sudo apt-get install openjdk-11-jdk git tar 
+sudo apt-get install openjdk-11-jdk git tar maven
 ```
 
 2. Download a IDE of your choice ( **NetBeans** thus far has been the most reliable ).
@@ -14,7 +14,12 @@ git clone https://github.com/KostasMparmparousis/uLookup.git
 sudo mkdir -p /etc/v_vd/
 sudo mkdir -p /etc/v_vd/conn
 sudo mkdir -p /etc/v_vd/tokens
-mkdir -p uLookup/src/main/resources/META-INF
+sudo mkdir -p /opt/uLookup/
+mkdir -p uLookup/source_code/
+mkdir -p uLookup/deployment/
+mkdir -p uLookup/testing/
+mkdir -p uLookup/source_code/src/main/resources/META-INF
+mkdir -p uLookup/source_code/logs/
 ```
 
 
@@ -34,14 +39,15 @@ tar xvzf uLookupFiles.tar.gz
 │   ├── institution_name_hrms2.properties (ELKE connection file)
 │   ├── institution_name_ds.properties (DS connection file)
 
+/opt/uLookup/
+├── log4j.properties
+
 ├── tokens
 │   ├── webAccessKey 
 │   ├── apiAccessKey 
 
-~/uLookup/src/main/resources/META-INF
+~/uLookup/souce_code/src/main/resources/META-INF
 ├── persistence.xml
-
-
 ```
 
 7. Open your IDE and load the project.
